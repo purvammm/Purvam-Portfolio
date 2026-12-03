@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prasiddhi · Animation & Visual Development Portfolio</title>
+  <meta name="description" content="Portfolio of Prasiddhi, design student: 2D animation, character design, storyboards, environment design and asset design." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f4a76b'/%3E%3Cpath d='M6 44c10-10 18-6 26-2s16 6 26-4v26H6z' fill='%233f7a4f'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Prasiddhi, back to top">P<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO: painted landscape ============ -->
+    <section class="hero" id="top">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="sun layer" data-depth="0.08" aria-hidden="true"></div>
+
+      <div class="clouds" aria-hidden="true">
+        <span class="cloud c1"></span>
+        <span class="cloud c2"></span>
+        <span class="cloud c3"></span>
+        <span class="cloud c4"></span>
+      </div>
+
+      <svg class="hills layer" data-depth="0.18" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 260 C 180 170 320 210 470 180 S 760 90 930 150 S 1250 120 1440 170 V400 H0Z" fill="#8fb6a3" />
+      </svg>
+      <svg class="hills layer" data-depth="0.32" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 300 C 220 230 360 280 560 250 S 900 190 1080 240 S 1330 230 1440 250 V400 H0Z" fill="#6c9b77" />
+      </svg>
+
+      <!-- A little house on the hill, because every painted landscape needs one -->
+      <div class="cottage layer" data-depth="0.38" aria-hidden="true">
+        <span class="roof"></span><span class="wall"></span><span class="window"></span><span class="smoke"><i></i><i></i><i></i></span>
+      </div>
+
+      <svg class="hills layer" data-depth="0.5" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 340 C 260 290 420 330 660 310 S 1040 270 1240 300 S 1400 300 1440 310 V400 H0Z" fill="#4d8159" />
+      </svg>
+
+      <div class="grass layer" data-depth="0.7" aria-hidden="true"></div>
+      <div class="petals" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="hello">hello there, I'm</p>
+        <h1 class="title" aria-label="Prasiddhi"><span class="title-letters" aria-hidden="true">Prasiddhi</span></h1>
+        <p class="roles">2D animation <i>·</i> character design <i>·</i> storyboards <i>·</i> environments <i>·</i> assets</p>
+        <p class="intro">Design student drawing worlds that feel lived in, with wind in the grass and a story in every frame.</p>
+        <a class="btn" href="#work">Step inside <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============ WORLDS (categories) ============ -->
+    <section class="worlds" id="work">
+      <header class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Pick a world to wander into</h2>
+        <p class="lede">Each category opens with its own little piece of animation. Click one and see.</p>
+      </header>
+
+      <div class="world-grid">
+        <button class="world" data-world="animation" type="button">
+          <span class="world-art art-animation" aria-hidden="true">
+            <i class="strip"></i><i class="ball"></i><i class="ground"></i>
+          </span>
+          <span class="world-meta">
+            <span class="world-num">01</span>
+            <span class="world-name">2D Animation</span>
+            <span class="world-desc">Frame-by-frame scenes, loops &amp; tests</span>
+          </span>
+          <span class="world-go" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+
+        <button class="world" data-world="character" type="button">
+          <span class="world-art art-character" aria-hidden="true">
+            <i class="body"></i><i class="head"></i><i class="eye l"></i><i class="eye r"></i><i class="leaf"></i>
+          </span>
+          <span class="world-meta">
+            <span class="world-num">02</span>
+            <span class="world-name">Character Design</span>
+            <span class="world-desc">Turnarounds, expressions &amp; line-ups</span>
+          </span>
+          <span class="world-go" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+
+        <button class="world" data-world="storyboard" type="button">
+          <span class="world-art art-storyboard" aria-hidden="true">
+            <i class="panel p1"></i><i class="panel p2"></i><i class="panel p3"></i><i class="panel p4"></i>
+          </span>
+          <span class="world-meta">
+            <span class="world-num">03</span>
+            <span class="world-name">Storyboards</span>
+            <span class="world-desc">Shots, staging &amp; sequences</span>
+          </span>
+          <span class="world-go" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+
+        <button class="world" data-world="environment" type="button">
+          <span class="world-art art-environment" aria-hidden="true">
+            <i class="mtn m1"></i><i class="mtn m2"></i><i class="tree"></i><i class="cloudlet"></i>
+          </span>
+          <span class="world-meta">
+            <span class="world-num">04</span>
+            <span class="world-name">Environment Design</span>
+            <span class="world-desc">Backgrounds, mood &amp; light</span>
+          </span>
+          <span class="world-go" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+
+        <button class="world" data-world="asset" type="button">
+          <span class="world-art art-asset" aria-hidden="true">
+            <i class="lantern"></i><i class="flame"></i><i class="sparkle s1"></i><i class="sparkle s2"></i>
+          </span>
+          <span class="world-meta">
+            <span class="world-num">05</span>
+            <span class="world-name">Asset Design</span>
+            <span class="world-desc">Props, vehicles &amp; little treasures</span>
+          </span>
+          <span class="world-go" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="about-art" aria-hidden="true">
+        <div class="portrait">
+          <span class="p-hair"></span><span class="p-face"></span><span class="p-eye l"></span><span class="p-eye r"></span><span class="p-blush l"></span><span class="p-blush r"></span><span class="p-smile"></span>
+        </div>
+        <p class="note">(swap me for a self-portrait!)</p>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About</p>
+        <h2>Drawing the quiet moments between the big ones</h2>
+        <p>I'm Prasiddhi, a design student who fell in love with hand-drawn animation: painted skies, soft light, characters who feel like old friends. I design the people, places and props that make a story feel real, then plan how the camera will find them.</p>
+        <p class="muted">Replace this paragraph with your own story: your college, what you're studying, and what you want to work on next.</p>
+        <ul class="tools" aria-label="Tools">
+          <li>Procreate</li><li>Photoshop</li><li>Toon Boom Harmony</li><li>Clip Studio Paint</li><li>Storyboard Pro</li><li>Blender</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow">Say hello</p>
+        <h2>Let's make something that moves</h2>
+        <p class="lede">Open to internships, collaborations and commissions.</p>
+        <a class="btn btn-big" href="mailto:hello@example.com">hello@example.com</a>
+        <ul class="socials">
+          <li><a href="#" aria-label="Instagram (add your link)">Instagram</a></li>
+          <li><a href="#" aria-label="ArtStation (add your link)">ArtStation</a></li>
+          <li><a href="#" aria-label="Behance (add your link)">Behance</a></li>
+          <li><a href="resume.pdf" aria-label="Resume (add your file)">Resume</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Prasiddhi · Drawn with care, one frame at a time.</p>
+  </footer>
+
+  <!-- SVG filter that gives the ink-bloom transition its wobbly, hand-painted edge -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="wobble" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="7" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="70" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <!-- ============ Category transition layer (filled by main.js) ============ -->
+  <div class="curtain" aria-hidden="true"></div>
+
+  <!-- ============ World view (opens when a category is chosen) ============ -->
+  <div class="world-view" id="world-view" role="dialog" aria-modal="true" aria-labelledby="wv-title" hidden>
+    <div class="wv-scenery" aria-hidden="true"></div>
+    <div class="wv-inner">
+      <header class="wv-head">
+        <button class="wv-back" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> All worlds</button>
+        <nav class="wv-tabs" aria-label="Categories"></nav>
+      </header>
+      <div class="wv-title-block">
+        <p class="wv-num"></p>
+        <h2 id="wv-title" class="wv-title"></h2>
+        <p class="wv-intro"></p>
+      </div>
+      <div class="wv-gallery"></div>
+    </div>
+  </div>
+
+  <!-- ============ Lightbox ============ -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Artwork preview" hidden>
+    <div class="lb-backdrop"></div>
+    <figure class="lb-figure">
+      <div class="lb-art"></div>
+      <figcaption><strong class="lb-title"></strong><span class="lb-meta"></span><span class="lb-desc"></span></figcaption>
+    </figure>
+    <button class="lb-close" type="button" aria-label="Close preview"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
