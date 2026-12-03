@@ -627,7 +627,7 @@ h2 {
 .world-view[data-world="storyboard"] .piece-art { --ratio: 16 / 9; border-bottom: 2.5px solid var(--ink); }
 .world-view[data-world="storyboard"] .piece-cap span { font: 600 1.15rem/1.2 var(--font-hand); color: var(--blue); }
 .world-view[data-world="environment"] .piece-art { --ratio: 21 / 10; }
-.world-view[data-world="asset"] .piece-art { --ratio: 1; }
+.world-view[data-world="asset"] .piece-art { --ratio: 1; background: #fcfaff; }
 .world-view[data-world="asset"] .piece-art > svg { animation: float 4s ease-in-out infinite; animation-delay: var(--float-d, 0s); }
 
 /* ==========================================================
